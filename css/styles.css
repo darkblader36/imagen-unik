@@ -1,0 +1,88 @@
+:root{--c:#009FE3;--m:#E5007E;--y:#FFED00;--k:#111;--gris:#f3f4f6;--borde:#e2e5e9;--txt:#1d2125}
+*{box-sizing:border-box}
+body{margin:0;font:15px/1.4 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;color:var(--txt);background:var(--gris)}
+.topbar{position:sticky;top:0;z-index:5;display:flex;align-items:center;gap:12px;flex-wrap:wrap;padding:8px 14px;background:#fff;border-bottom:4px solid;border-image:linear-gradient(90deg,var(--c) 33%,var(--m) 33% 66%,var(--y) 66%) 1}
+.topbar-logo{height:58px;width:auto}
+nav{display:flex;gap:6px}
+.tab{border:0;background:var(--gris);padding:10px 16px;border-radius:999px;font:inherit;font-weight:600;cursor:pointer}
+.tab.active{background:var(--k);color:#fff}
+.badge-demo{margin-left:auto;font-size:12px;background:var(--y);padding:4px 10px;border-radius:999px;font-weight:600}
+main{max-width:1200px;margin:0 auto;padding:14px}
+h2{margin:6px 0 12px}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(290px,1fr));gap:12px}
+.card{background:#fff;border:1px solid var(--borde);border-radius:14px;padding:14px}
+.card h3{margin:0 0 2px;font-size:17px}
+.card .desc{color:#5b6570;font-size:13px;margin:0 0 8px}
+.unidad{display:inline-block;font-size:12px;font-weight:700;background:var(--c);color:#fff;border-radius:6px;padding:2px 8px}
+.card-head{display:flex;gap:10px;align-items:center;margin-bottom:6px}
+.card-head .ico{font-size:28px}
+table{border-collapse:collapse;width:100%}
+.tiers td,.tiers th{padding:4px 0;font-size:14px;text-align:left}
+.tiers td:last-child,.tiers th:last-child{text-align:right;font-weight:600}
+.chips{display:flex;flex-wrap:wrap;gap:6px;margin:8px 0}
+.chip{font-size:12.5px;background:var(--gris);border-radius:8px;padding:4px 8px}
+.chip b{color:var(--m)}
+.small{font-size:12px;color:#6b7580}
+.btn{border:0;border-radius:10px;padding:10px 14px;font:inherit;font-weight:600;cursor:pointer;background:var(--k);color:#fff}
+.btn.sec{background:#fff;color:var(--k);border:1px solid var(--borde)}
+.btn.mag{background:var(--m)}
+.btn.cian{background:var(--c)}
+.btn.wa{background:#25D366}
+.btn.peq{padding:6px 10px;font-size:13px}
+.btn.rojo{background:#fff;color:#b00020;border:1px solid #f1c0c8}
+.card .btn{width:100%;margin-top:6px}
+.cot-layout{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);gap:14px;align-items:start}
+@media(max-width:900px){.cot-layout{grid-template-columns:1fr}}
+.panel{background:#fff;border:1px solid var(--borde);border-radius:14px;padding:14px;margin-bottom:12px}
+.panel h3{margin:0 0 10px;font-size:16px}
+.fila{display:grid;grid-template-columns:repeat(auto-fit,minmax(110px,1fr));gap:8px}
+label{display:block;font-size:12px;font-weight:600;color:#4a535c}
+input,select,textarea{width:100%;font:inherit;padding:9px;border:1px solid var(--borde);border-radius:8px;background:#fff;margin-top:3px}
+.linea{border:1px solid var(--borde);border-radius:12px;padding:10px;margin-bottom:10px;background:#fafbfc}
+.linea-head{display:flex;gap:8px;align-items:center;margin-bottom:8px}
+.linea-head select{margin:0;font-weight:600}
+.checks{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:4px 10px;margin-top:8px}
+.checks label{display:flex;gap:8px;align-items:center;font-weight:500;font-size:13.5px;color:var(--txt)}
+.checks input{width:auto;margin:0}
+.checks .costo{margin-left:auto;color:#6b7580;font-size:12px}
+.linea-total{display:flex;justify-content:space-between;margin-top:8px;font-weight:700}
+.acciones{display:flex;gap:8px;flex-wrap:wrap}
+/* hoja de cotización */
+.hoja-wrap{overflow:auto}
+.hoja{background:#fff;border:1px solid var(--borde);border-radius:4px;padding:28px;min-width:560px;max-width:820px;margin:0 auto;box-shadow:0 2px 10px #0001;font-size:13px}
+.hoja .enc{display:flex;justify-content:space-between;gap:16px;border-bottom:4px solid;border-image:linear-gradient(90deg,var(--c) 33%,var(--m) 33% 66%,var(--y) 66%) 1;padding-bottom:12px}
+.hoja .enc img{height:105px;width:auto}
+.hoja .enc .neg{font-size:12px;color:#444;margin-top:4px}
+.hoja .enc .folio{text-align:right}
+.hoja .enc .folio h1{margin:0;font-size:22px;letter-spacing:1px}
+.hoja .enc .folio div{margin-top:3px}
+.hoja .cli{display:flex;justify-content:space-between;gap:16px;margin:14px 0}
+.hoja .cli div{flex:1}
+.hoja .lbl{font-size:11px;text-transform:uppercase;color:#777;font-weight:700;letter-spacing:.5px}
+.hoja table.part{margin-top:6px}
+.part th{background:var(--k);color:#fff;text-align:left;padding:7px 8px;font-size:12px}
+.part td{padding:8px;border-bottom:1px solid var(--borde);vertical-align:top}
+.part .r{text-align:right;white-space:nowrap}
+.part .sub{color:#555;font-size:12px;margin-top:2px}
+.part .ac td{border:0;padding:1px 8px 1px 24px;font-size:12px;color:#444}
+.part tr.fin td{border-bottom:1px solid var(--borde)}
+.tot{margin:12px 0 0 auto;width:260px}
+.tot div{display:flex;justify-content:space-between;padding:3px 0}
+.tot .gran{font-size:17px;font-weight:800;border-top:2px solid var(--k);margin-top:4px;padding-top:6px}
+.tot .gran span:last-child{color:var(--m)}
+.hoja .notas{margin-top:16px;font-size:12px;color:#444;border-top:1px dashed var(--borde);padding-top:10px}
+.hoja .notas p{margin:2px 0}
+.hoja .pie{margin-top:14px;text-align:center;font-size:11px;color:#777}
+.vacio{text-align:center;color:#888;padding:20px}
+@media print{
+  @page{size:Letter;margin:12mm}
+  body{background:#fff}
+  .no-print,.topbar{display:none!important}
+  main{max-width:none;padding:0}
+  #vista-catalogo{display:none!important}
+  .cot-layout{display:block}
+  .hoja-wrap{overflow:visible}
+  .hoja{border:0;box-shadow:none;padding:0;max-width:none;min-width:0;margin:0}
+  .part th,.hoja .enc{-webkit-print-color-adjust:exact;print-color-adjust:exact}
+  .part tr{break-inside:avoid}
+}

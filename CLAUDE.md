@@ -50,9 +50,10 @@ Documento de arranque para cualquier chat que trabaje en este proyecto. Léelo c
 
 ## Terminado
 - Repositorio creado, logo y flyer guardados, plan inicial (este archivo).
+- Prototipo v0.1 (`index.html`, `js/`, `css/`): catálogo con 7 productos, unidades, escalones de precio, mínimos y acabados con costo; cotización en pantalla con cálculo, IVA opcional, PDF (imprimir a PDF) con logo y envío por WhatsApp. Datos de ejemplo en `js/data.js`; lógica en `js/calc.js`. Se abre con doble clic en `index.html`.
 
 ## Pendiente, en orden
-1. Prototipo navegable (demo local con datos de ejemplo) para validar con la agencia: catálogo, cotización con PDF, pedido, tablero de producción.
+1. Prototipo navegable: faltan pedido (convertir cotización) y tablero de producción. Validar catálogo y cotización con la agencia y cambiar precios reales en `js/data.js`.
 2. Servidor Supabase con usuarios, roles, bitácora y tiempo real.
 3. Cobros e inventario.
 4. Vista del dueño y reportes.
