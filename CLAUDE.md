@@ -51,9 +51,10 @@ Documento de arranque para cualquier chat que trabaje en este proyecto. Léelo c
 ## Terminado
 - Repositorio creado, logo y flyer guardados, plan inicial (este archivo).
 - Prototipo v0.1 (`index.html`, `js/`, `css/`): catálogo con 7 productos, unidades, escalones de precio, mínimos y acabados con costo; cotización en pantalla con cálculo, IVA opcional, PDF (imprimir a PDF) con logo y envío por WhatsApp. Datos de ejemplo en `js/data.js`; lógica en `js/calc.js`. Se abre con doble clic en `index.html`.
+- Prototipo v0.2 (`js/pedidos.js`): convertir cotización en pedido con ficha técnica obligatoria (medidas, notas de letras 3D/DTF, fecha compromiso, referencia del archivo); lista de pedidos; tablero por estado (filtro diseño/producción/equipo, urgentes primero, atrasados en rojo, mover con ◀ ▶); detalle con asignado, equipo, prioridad, bitácora con usuario (selector de usuario de ejemplo) y orden de trabajo imprimible sin precios. Pedidos de ejemplo en `semilla()`; todo se guarda en localStorage (sin servidor).
 
 ## Pendiente, en orden
-1. Prototipo navegable: faltan pedido (convertir cotización) y tablero de producción. Validar catálogo y cotización con la agencia y cambiar precios reales en `js/data.js`.
+1. Validar el prototipo con la agencia: precios reales en `js/data.js`, personal y equipos reales (`USUARIOS`, `PERSONAL`, `EQUIPOS`), reglas de la ficha técnica.
 2. Servidor Supabase con usuarios, roles, bitácora y tiempo real.
 3. Cobros e inventario.
 4. Vista del dueño y reportes.

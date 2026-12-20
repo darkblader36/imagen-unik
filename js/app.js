@@ -30,7 +30,11 @@ function ir(v) {
   document.querySelectorAll('.tab').forEach(t => t.classList.toggle('active', t.dataset.vista === v));
   $('#vista-catalogo').hidden = v !== 'catalogo';
   $('#vista-cotizacion').hidden = v !== 'cotizacion';
+  $('#vista-pedidos').hidden = v !== 'pedidos';
+  $('#vista-tablero').hidden = v !== 'tablero';
   if (v === 'cotizacion') { renderEditor(); renderHoja(); }
+  if (v === 'pedidos') renderPedidos();
+  if (v === 'tablero') renderTablero();
   window.scrollTo(0, 0);
 }
 document.querySelectorAll('.tab').forEach(t => t.onclick = () => ir(t.dataset.vista));
@@ -106,6 +110,7 @@ function renderEditor() {
   <div class="acciones">
     <button class="btn mag" id="pdf">Descargar PDF / Imprimir</button>
     <button class="btn wa" id="wa">Enviar por WhatsApp</button>
+    <button class="btn cian" id="aPedido">${Q.pedido ? 'Ver pedido ' + esc(Q.pedido) : 'Convertir en pedido'}</button>
     <button class="btn sec" id="nueva">Nueva cotización</button></div>`;
   enlazarEditor(); actualizarSubtotales();
 }
@@ -129,6 +134,7 @@ function enlazarEditor() {
   ed.querySelectorAll('[data-del]').forEach(el => el.onclick = () => { Q.lineas.splice(el.dataset.del, 1); guardar(); renderEditor(); renderHoja(); });
   $('#add').onclick = () => { Q.lineas.push(nuevaLinea($('#nuevo-prod').value)); guardar(); renderEditor(); renderHoja(); };
   $('#pdf').onclick = () => window.print();
+  $('#aPedido').onclick = () => abrirConversion();
   $('#nueva').onclick = () => { if (confirm('¿Empezar una cotización nueva? Se pierde la actual.')) { Q = nuevaCotizacion(); guardar(); renderEditor(); renderHoja(); } };
   $('#wa').onclick = () => {
     const c = calcCotizacion(Q);

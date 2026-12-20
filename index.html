@@ -13,8 +13,11 @@
   <nav>
     <button data-vista="catalogo" class="tab active">Catálogo</button>
     <button data-vista="cotizacion" class="tab">Cotización</button>
+    <button data-vista="pedidos" class="tab">Pedidos</button>
+    <button data-vista="tablero" class="tab">Tablero</button>
   </nav>
-  <span class="badge-demo">Prototipo · precios de ejemplo</span>
+  <span class="badge-demo">Prototipo · datos de ejemplo</span>
+  <label class="usr">Usuario <select id="usuario"></select></label>
 </header>
 
 <main>
@@ -25,10 +28,15 @@
       <div class="hoja-wrap"><article id="hoja" class="hoja"></article></div>
     </div>
   </section>
+  <section id="vista-pedidos" class="vista no-print" hidden></section>
+  <section id="vista-tablero" class="vista no-print" hidden></section>
+  <article id="orden-hoja" class="hoja"></article>
 </main>
+<dialog id="dlg" class="no-print"></dialog>
 
 <script src="js/data.js"></script>
 <script src="js/calc.js"></script>
 <script src="js/app.js"></script>
+<script src="js/pedidos.js"></script>
 </body>
 </html>

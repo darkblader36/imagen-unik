@@ -66,3 +66,18 @@ const NEGOCIO = {
   vigenciaDias: 15,
   anticipo: 0.5
 };
+
+// ---- Pedidos y producción (nombres de ejemplo; se reemplazarán con el personal real) ----
+const ESTADOS = [
+  { id: 'confirmado', nombre: 'Confirmado', area: 'diseno', color: '#6b7580' },
+  { id: 'diseno', nombre: 'En diseño', area: 'diseno', color: '#E5007E' },
+  { id: 'aprobacion', nombre: 'Esperando aprobación', area: 'diseno', color: '#c98a00' },
+  { id: 'produccion', nombre: 'En producción', area: 'produccion', color: '#009FE3' },
+  { id: 'terminado', nombre: 'Terminado', area: 'produccion', color: '#1a9d55' },
+  { id: 'entregado', nombre: 'Entregado / instalado', area: 'produccion', color: '#111111' }
+];
+const USUARIOS = ['Dueño', 'Ventas', 'Diseño 1', 'Diseño 2', 'Producción'];
+const PERSONAL = ['Ventas', 'Diseño 1', 'Diseño 2', 'Producción'];
+const EQUIPOS = ['Impresora', 'Plotter de corte', 'DTF', 'Instalación', 'Mesa de acabados'];
+// Productos cuya nota es obligatoria en la ficha técnica y qué debe decir
+const NOTA_OBLIGATORIA = { 'letras-3d': 'texto, tipografía y alto de las letras', dtf: 'diseño y tallas/cantidades por talla' };
